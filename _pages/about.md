@@ -38,30 +38,11 @@ redirect_from:
       <p>
         Before joining Ohio State, I was a Postdoctoral Associate at the MIT Center for Transportation &amp; Logistics and held academic appointments at the University of Oregon and the University of Alabama. I completed my Ph.D. in Operations Management (Decision Sciences Track, Econometrics Minor) from Rensselaer Polytechnic Institute, where I was advised by <a href="https://faculty.rpi.edu/m-hakan-hekimoglu" target="_blank" rel="noopener noreferrer">Dr. Mert Hekimoğlu</a> and <a href="https://faculty.rpi.edu/ravi-ravichandran" target="_blank" rel="noopener noreferrer">Dr. T. Ravichandran</a>.
       </p>
-
       <div class="job-market-note">
-
-  <p>
-    I am on the <span class="job-market-year"><strong>2026–27</strong></span> Academic Job Market.
-  </p>
-
-  <!-- <p>
-    I will be presenting my job-market paper,
-    <strong><em>Learning to Comply or Learning to Improve? Organizational Learning and Geography in Pharmaceutical Manufacturing</em></strong>,
-    at:
-  </p>
-
-  <ul class="job-market-talks">
-    <li>
-      <strong>INFORMS 2026</strong> — November 1, 2026, 2:45 PM, Session: <em>Responsible Operations, Supply Chains, and Social Impact,</em> Moscone South, Room 207, Level 2
-    </li>
-
-    <li>
-      <strong>DSI 2026</strong> — November 22, 2026, 4:30 PM, Session: <em>Healthcare and Life-Science Supply Chain Risk,</em> SF Marriott Marquis, 5th Floor, Sierra D
-    </li>
-  </ul>
-
-</div> -->
+        <p>
+          I am on the <span class="job-market-year"><strong>2026–27</strong></span> Academic Job Market.
+        </p>
+      </div>
 
       <a class="home-cv-button" href="{{ '/files/CV_Shailesh_Divey.pdf' | relative_url }}">
         <i class="fas fa-download" aria-hidden="true"></i> View / Download CV
