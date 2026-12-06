@@ -18,13 +18,27 @@ compact: true
   <button class="research-filter" data-filter="conference">Conference Proceedings</button>
 </div>
 
-<div class="research-item" data-status="published">
+<div class="research-theme-filters">
+  <button class="theme-filter active" data-theme="all">All Themes</button>
+  <button class="theme-filter" data-theme="scm">SCM</button>
+  <button class="theme-filter" data-theme="opex">OPEX</button>
+  <button class="theme-filter" data-theme="ai-social-good">AI Social Good</button>
+  <button class="theme-filter" data-theme="humanitarian">Humanitarian</button>
+  <button class="theme-filter" data-theme="ai-safety">AI Safety</button>
+  <button class="theme-filter" data-theme="misc">Misc</button>
+</div>
+
+<div class="research-item" data-status="published" data-themes="scm">
   <div class="research-year">2024</div>
   <div class="research-paper">
+
 
     <div class="paper-entry">
       <h3><a href="https://doi.org/10.1177/10591478241264797">The Role of Real-Time Event Monitoring in Dynamic Response to Disruptions</a></h3>
       <span class="research-status">Published / Accepted</span>
+      <div class="research-theme-tags">
+        <span class="research-theme-tag tag-scm">SCM</span>
+      </div>
       <p>Shailesh J. Divey, M. Hakan Hekimoğlu, and T. Ravichandran.</p>
       <p><em>Production and Operations Management</em>, 33(10), 2031-2050, 2024.</p>
     </div>
@@ -32,13 +46,16 @@ compact: true
   </div>
 </div>
 
-<div class="research-item" data-status="review">
+<div class="research-item" data-status="review" data-themes="scm">
   <div class="research-year">2026</div>
   <div class="research-paper">
 
     <div class="paper-entry">
       <h3>The Role of Firm Risk in Supply Chain Network Adaptation</h3>
       <span class="research-status">Under Review</span>
+      <div class="research-theme-tags">
+        <span class="research-theme-tag tag-scm">SCM</span>
+      </div>
       <p>Shailesh J. Divey, M. Hakan Hekimoğlu, and T. Ravichandran.</p>
       <p><em>Minor Revision</em> at <strong>Production and Operations Management.</strong></p>
       <details class="paper-abstract">
@@ -63,13 +80,17 @@ compact: true
   </div>
 </div>
 
-<div class="research-item" data-status="review">
+<div class="research-item" data-status="review" data-themes="ai-social-good humanitarian">
   <div class="research-year">2026</div>
   <div class="research-paper">
 
     <div class="paper-entry">
       <h3>Using Spatiotemporal Analysis to Identify Potential Sex Trafficking Victims in Commercial Sex Advertisements</h3>
       <span class="research-status">Under Review</span>
+      <div class="research-theme-tags">
+        <span class="research-theme-tag tag-ai-social-good">AI Social Good</span>
+        <span class="research-theme-tag tag-humanitarian">Humanitarian</span>
+      </div>
       <p>N. K. Freeman, Shailesh J. Divey, G. J. Bott, and B. K. Keskin.</p>
       <p><em>Reject &amp; Resubmit</em> at <strong>Management Science.</strong></p>
       <details class="paper-abstract">
@@ -91,13 +112,17 @@ compact: true
   </div>
 </div>
 
-<div class="research-item" data-status="review">
+<div class="research-item" data-status="review" data-themes="scm opex">
   <div class="research-year">2026</div>
   <div class="research-paper">
 
     <div class="paper-entry">
       <h3>Broken Generic Drug Supply Chains: Evidence from Metformin</h3>
       <span class="research-status">Under Review</span>
+      <div class="research-theme-tags">
+        <span class="research-theme-tag tag-scm">SCM</span>
+        <span class="research-theme-tag tag-opex">OPEX</span>
+      </div>
       <p>J. V. Gray, R. Handfield, Shailesh J. Divey, A. Sahebi-Fakhrabad, A. Sadeghi, N. Sharma, P. Butler, B. Teasdale, K. Schulman, and D. Light.</p>
       <p><em>Major Revision</em> at <strong>Health Affairs Scholar.</strong></p>
       <details class="paper-abstract">
@@ -122,15 +147,18 @@ compact: true
   </div>
 </div>
 
-<div class="research-item" data-status="review">
+<div class="research-item" data-status="review" data-themes="scm">
   <div class="research-year">2026</div>
   <div class="research-paper">
 
     <div class="paper-entry">
       <h3>Live-Streaming and Impulse Buying in E-Commerce: A Dual-Channel Supply Chain</h3>
       <span class="research-status">Under Review</span>
+      <div class="research-theme-tags">
+        <span class="research-theme-tag tag-scm">SCM</span>
+      </div>
       <p>B. J. Ma, J. Zhao, Shailesh J. Divey, R. Z. Farahani.</p>
-      <p><em>Major Revision</em> at <strong>International Journal of Production Economics.</strong></p>
+      <p><em>Minor Revision</em> at <strong>International Journal of Production Economics.</strong></p>
       <details class="paper-abstract">
         <summary class="btn btn--small">Abstract</summary>
 
@@ -156,20 +184,26 @@ compact: true
   </div>
 </div>
 
-<div class="research-item" data-status="working">
+<div class="research-item" data-status="working" data-themes="scm opex">
   <div class="research-year">2026</div>
   <div class="research-paper">
 
     <div class="paper-entry">
 
       <h3>
-        Learning to Comply or Learning to Improve? Organizational Learning and Geography in Pharmaceutical Manufacturing
+        Learning to Comply or Learning to Improve? Organizational Learning in Pharmaceutical Manufacturing
       </h3>
       <span class="research-status">Working Paper</span>
+      <div class="research-theme-tags">
+        <span class="research-theme-tag tag-scm">SCM</span>
+        <span class="research-theme-tag tag-opex">OPEX</span>
+      </div>
 
       <p>
         with N. Safaei and J. Gray.
       </p>
+
+      <p><em>In preparation for submission</em> to <strong>Management Science.</strong></p>
 
       <details class="paper-abstract paper-abstract-inline">
         <summary class="btn btn--small">Abstract</summary>
@@ -199,12 +233,16 @@ compact: true
   </div>
 </div>
 
-<div class="research-item" data-status="working">
+<div class="research-item" data-status="working" data-themes="scm opex">
   <div class="research-year">2026</div>
   <div class="research-paper">
 
     <div class="paper-entry"><h3>Measuring Latent Quality Risk in Pharmaceutical Manufacturing</h3>
       <span class="research-status">Working Paper</span>
+      <div class="research-theme-tags">
+        <span class="research-theme-tag tag-scm">SCM</span>
+        <span class="research-theme-tag tag-opex">OPEX</span>
+      </div>
       <p>with I. Lugovoi, E. Siemsen, and J. Gray.</p>
       <a href="/files/LQR_Slides.pdf"
         class="btn btn--small"
@@ -217,13 +255,16 @@ compact: true
   </div>
 </div>
 
-<div class="research-item" data-status="working">
+<div class="research-item" data-status="working" data-themes="scm">
   <div class="research-year">2026</div>
   <div class="research-paper">
 
     <div class="paper-entry"><h3>Information Design with Endogenous Learning in Supply Chains</h3>
       <span class="research-status">Working Paper</span>
-      <p><em>In preparation for submission</em> to <strong>Manufacturing &amp; Service Operations Management.</strong></p>
+      <div class="research-theme-tags">
+        <span class="research-theme-tag tag-scm">SCM</span>
+      </div>
+      <p><em>Submitted</em> to <strong>Manufacturing &amp; Service Operations Management.</strong></p>
       <details class="paper-abstract">
         <summary class="btn btn--small">Abstract</summary>
 
@@ -242,12 +283,16 @@ compact: true
 </div>
 
 
-<div class="research-item" data-status="working">
+<div class="research-item" data-status="working" data-themes="scm opex">
   <div class="research-year">2026</div>
   <div class="research-paper">
 
     <div class="paper-entry"><h3>From Label to Factory Floor: Integrating FDA Data Systems for Pharmaceutical Supply Chain Research</h3>
       <span class="research-status">Working Paper</span>
+      <div class="research-theme-tags">
+        <span class="research-theme-tag tag-scm">SCM</span>
+        <span class="research-theme-tag tag-opex">OPEX</span>
+      </div>
       <p>with J. Gray, R. Handfield, A. Sahebi-Fakhrabad, and A. Sadeghi.</p>
       <details class="paper-abstract">
           <summary class="btn btn--small">Abstract</summary>
@@ -269,12 +314,16 @@ compact: true
   </div>
 </div>
 
-<div class="research-item" data-status="progress">
+<div class="research-item" data-status="progress" data-themes="scm opex">
   <div class="research-year">2026</div>
   <div class="research-paper">
 
-    <div class="paper-entry"><h3>From Regulatory Text to Shortage Risk: An NLP and LLM Framework for Pharmaceutical Quality Risk Prediction</h3>
-      <span class="research-status">Work in Progress</span>
+    <div class="paper-entry"><h3>Drug Shortages and Manufacturing Quality: What Regulatory Signals Can and Cannot Tell Us.</h3>
+      <span class="research-status">Working Paper</span>
+      <div class="research-theme-tags">
+        <span class="research-theme-tag tag-scm">SCM</span>
+        <span class="research-theme-tag tag-opex">OPEX</span>
+      </div>
       <p>with J. Gray, R. Handfield, A. Sahebi-Fakhrabad, and A. Sadeghi.</p>
       <details class="paper-abstract">
           <summary class="btn btn--small">Abstract</summary>
@@ -302,13 +351,51 @@ compact: true
   </div>
 </div>
 
+<div class="research-item" data-status="progress" data-themes="ai-safety scm">
+  <div class="research-year">2026</div>
+  <div class="research-paper">
 
-<div class="research-item" data-status="progress">
+    <div class="paper-entry"><h3>Learning to Comply or Learning to Improve? Optimal Monitoring and Feedback for Autonomous Operational Agents</h3>
+      <span class="research-status">Work in Progress</span>
+      <div class="research-theme-tags">
+        <span class="research-theme-tag tag-ai-safety">AI Safety</span>
+        <span class="research-theme-tag tag-scm">SCM</span>
+      </div>
+      <details class="paper-abstract">
+          <summary class="btn btn--small">Abstract</summary>
+
+          <div class="abstract-text">
+            <p>
+              How should organizations design monitoring, feedback, and verification for autonomous AI agents so that the agents learn to make economically better operational decisions 
+              rather than merely improve their evaluation scores? Autonomous language-model agents are increasingly capable of generating operational decisions, yet their
+              deployment raises a problem distinct from solving the underlying optimization model: organizations rarely observe all consequences of an action immediately or at acceptable cost. 
+              They rely on service indicators, sampled audits, approval rules, and delayed outcome reports. These instruments both assess the agent and supply information that may shape its next decision. 
+              An agent can therefore become better at satisfying an evaluator without becoming better at allocating scarce resources. Conversely, external verification may prevent a costly execution error 
+              without improving the agent’s decision policy. Our central premise is that monitoring is not merely a measurement device; it is an operational design choice that affects learning, implementation 
+              reliability, and realized economic value. 
+              
+              We ask: When does selective evaluation feedback improve an autonomous agent’s underlying operational performance, when can it redirect adaptation toward 
+              measured outcomes, and how should monitoring, disclosure, and verification be jointly configured? This paper builds on multitask incentives (Holmström and Milgrom 1991), formal reward misspecification 
+              (Skalse et al. 2022), and scalable supervision (Amodei et al. 2016). Its intended contribution is neither a new demonstration that imperfect proxies can fail nor another model leaderboard. 
+              It is a tractable economic account of how the operational environment determines the costs and benefits of feedback, coupled with a prescriptive oversight policy<br><br>
+            </p>
+          </div>
+      </details>
+    </div>
+
+  </div>
+</div>
+
+
+<div class="research-item" data-status="progress" data-themes="ai-social-good">
   <div class="research-year">2026</div>
   <div class="research-paper">
 
     <div class="paper-entry"><h3>The Complexity-Interpretability Tradeoff Between Risk-scoring Methods: Implications for State Medicaid Agencies</h3>
       <span class="research-status">Work in Progress</span>
+      <div class="research-theme-tags">
+        <span class="research-theme-tag tag-ai-social-good">AI Social Good</span>
+      </div>
       <p>with N. Freeman, D. Lewis, and J. Parton. <em>In preparation for submission</em> to <strong>Health Affairs.</strong></p>
       <a href="/files/Medicaid-Fairness AI Paper.pdf"
         class="btn btn--small"
@@ -320,12 +407,15 @@ compact: true
   </div>
 </div>
 
-<div class="research-item" data-status="progress">
+<div class="research-item" data-status="progress" data-themes="misc">
   <div class="research-year">2026</div>
   <div class="research-paper">
 
     <div class="paper-entry"><h3>Formulating the OLS Regression Problem as Error-Restricted NLP to Simultaneously Test Gauss-Markov Conditions</h3>
       <span class="research-status">Work in Progress</span>
+      <div class="research-theme-tags">
+        <span class="research-theme-tag tag-misc">Misc</span>
+      </div>
       <p>with J. Cochran.</p>
       <a href="/files/Restricted Error Regression.pdf"
         class="btn btn--small"
@@ -337,12 +427,17 @@ compact: true
   </div>
 </div>
 
-<div class="research-item" data-status="progress">
+<div class="research-item" data-status="progress" data-themes="scm misc">
   <div class="research-year">2026</div>
   <div class="research-paper">
 
     <div class="paper-entry"><h3>Warehouse AS/RS Simulation with Reinforcement Learning: A Resilience-Focused Technology Selection Approach</h3>
       <span class="research-status">Work in Progress</span>
+      <div class="research-theme-tags">
+        <span class="research-theme-tag tag-scm">SCM</span>
+        <span class="research-theme-tag tag-misc">Misc</span>
+      </div>
+
       <div class="paper-links">
         <a href="https://github.com/ShaileshDivey/Automated-Warehouse-DES"
           class="btn btn--small"
@@ -393,7 +488,7 @@ compact: true
   </div>
 </div>
 
-<script>
+<!-- <script>
 document.addEventListener("DOMContentLoaded", function () {
 
   const buttons = document.querySelectorAll(".research-filter");
@@ -421,6 +516,76 @@ document.addEventListener("DOMContentLoaded", function () {
 
       });
 
+    });
+
+  });
+
+});
+</script> -->
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  const statusButtons = document.querySelectorAll(".research-filter");
+  const themeButtons = document.querySelectorAll(".theme-filter");
+  const items = document.querySelectorAll(".research-item");
+
+  let activeStatus = "all";
+  let activeTheme = "all";
+
+  function applyFilters() {
+
+    items.forEach((item) => {
+
+      const status = item.dataset.status;
+      const themes = (item.dataset.themes || "").split(/\s+/);
+
+      const statusMatch =
+        activeStatus === "all" ||
+        status === activeStatus;
+
+      const themeMatch =
+        activeTheme === "all" ||
+        themes.includes(activeTheme);
+
+      item.classList.toggle(
+        "is-hidden",
+        !(statusMatch && themeMatch)
+      );
+
+    });
+  }
+
+  statusButtons.forEach((button) => {
+
+    button.addEventListener("click", () => {
+
+      statusButtons.forEach((b) =>
+        b.classList.remove("active")
+      );
+
+      button.classList.add("active");
+
+      activeStatus = button.dataset.filter;
+
+      applyFilters();
+    });
+
+  });
+
+  themeButtons.forEach((button) => {
+
+    button.addEventListener("click", () => {
+
+      themeButtons.forEach((b) =>
+        b.classList.remove("active")
+      );
+
+      button.classList.add("active");
+
+      activeTheme = button.dataset.theme;
+
+      applyFilters();
     });
 
   });

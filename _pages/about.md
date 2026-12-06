@@ -45,7 +45,7 @@ redirect_from:
     I am on the <span class="job-market-year"><strong>2026–27</strong></span> Academic Job Market.
   </p>
 
-  <p>
+  <!-- <p>
     I will be presenting my job-market paper,
     <strong><em>Learning to Comply or Learning to Improve? Organizational Learning and Geography in Pharmaceutical Manufacturing</em></strong>,
     at:
@@ -61,7 +61,7 @@ redirect_from:
     </li>
   </ul>
 
-</div>
+</div> -->
 
       <a class="home-cv-button" href="{{ '/files/CV_Shailesh_Divey.pdf' | relative_url }}">
         <i class="fas fa-download" aria-hidden="true"></i> View / Download CV
@@ -72,9 +72,9 @@ redirect_from:
           <h2>Research Interests</h2>
           <ul>
             <li>Supply Chain Risk Management</li>
-            <li>Pharmaceutical Manufacturing &amp; Quality</li>
-            <li>Information Design</li>
+            <li>Operational Excellence in Pharmaceutical Manufacturing &amp; Quality</li>
             <li>AI &amp; Analytics for Social Good</li>
+            <li>AI Safety Research</li>
           </ul>
         </section>
 

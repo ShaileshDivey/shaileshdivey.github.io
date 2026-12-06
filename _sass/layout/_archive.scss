@@ -313,7 +313,7 @@
 
 }
 
-/* Experimental Research page
+/* Research page
    ========================================================================== */
 
 /* Filter buttons */
@@ -476,6 +476,72 @@
   background: #9c7b96;
   color: #e6e2e7;
 }
+
+/* Research theme filters
+   ========================================================================== */
+
+.research-theme-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: -0.8rem 0 1.6rem;
+}
+
+.theme-filter {
+  appearance: none;
+
+  padding: 0.34rem 0.65rem;
+
+  border: 1px solid #c8cdd2;
+  border-radius: 999px;
+
+  background: #fff;
+  color: #555;
+
+  font-family: inherit;
+  font-size: 0.76rem;
+
+  cursor: pointer;
+
+  transition:
+    background 0.15s ease,
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.theme-filter:hover {
+  background: #f2f4f6;
+}
+
+.theme-filter.active {
+  background: #34495e;
+  border-color: #34495e;
+  color: #fff;
+}
+
+.research-theme-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+
+  margin: 0.25rem 0 0.35rem;
+}
+
+.research-theme-tag {
+  display: inline-block;
+
+  padding: 0.15rem 0.42rem;
+
+  border-radius: 999px;
+
+  background: #eef1f4;
+  color: #382872;
+
+  font-size: 0.64rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
 
 
 /* Mobile */
